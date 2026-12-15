@@ -9,7 +9,7 @@ I've been musing about the state of AI, LLMs, agents, or whatever we're calling 
 
 Some folks vibe code and are like "Yes, I did it!" And they're right. They did it. They created an MVP, a minimum viable product. That's a legit milestone, and anyone who gets to an MVP should take a minute and feel good about it.
 
-But MVP isn't the end. It's the start. All those great ideas? The ones where, as you were building, you thought "this would be really cool!" and threw them into the pot? Hold that thought.
+But MVP isn't the end. It's the start. All those great ideas? The ones where, as you were building, you thought "this would be really cool!" so you threw them into the pot.
 
 ## STAR after MVP
 
