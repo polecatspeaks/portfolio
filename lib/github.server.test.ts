@@ -1,10 +1,10 @@
 // Deviation from the plan's literal snippet, disclosed: the plan's test fixtures
 // assume a single-entry data/featured-repos.json (every assertion below processes
 // exactly one fetch response against exactly one declared repo). The real, owner-
-// authored data/featured-repos.json now lists two real repos (StarCar and
-// Project-Bootstrapping, per the owner's explicit instruction), which would break
-// every assertion here since the mocked fetch would be invoked twice against a
-// single mockResolvedValue. Mocking the data module - matching the same
+// authored data/featured-repos.json lists more than one real repo (per the owner's
+// explicit instruction), which would break every assertion here since the mocked
+// fetch would be invoked once per repo against a single mockResolvedValue. The
+// fixture name below is arbitrary; Project-Bootstrapping is no longer featured. Mocking the data module - matching the same
 // jest.doMock/virtual pattern already used in lib/resume.test.ts's second test -
 // keeps this a true unit test of the loader logic, decoupled from production data
 // content, rather than re-writing every fixture into an every-changes-when-data-

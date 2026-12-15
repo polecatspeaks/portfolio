@@ -5,8 +5,13 @@
     "story": "StarCar is a visualizer for multi-agent and subagent processing. It treats an agentic development pipeline like a rail yard, with trains, cars, gates, and freight, so the work can be watched instead of guessed at. The Go server polls the artifact store and serves a live board, because even robots deserve a status board before they invent folklore."
   },
   {
-    "repo": "polecatspeaks/Project-Bootstrapping",
-    "headline": "Starting projects with memory",
-    "story": "Project-Bootstrapping is a set of starting files for new agentic projects, so Claude Code can begin with useful prior art instead of an empty room and vibes. It captures rules and exemplars together, because rules without examples tend to become decorative. The point is to avoid paying the founding tax twice."
+    "repo": "polecatspeaks/agent-herder",
+    "headline": "Keeping coding agents honest",
+    "story": "Agent Herder is a starter kit of rules and worked examples for building software with AI coding agents. One agent does the work and a different agent, starting fresh, checks it, and when the checker says no, the no sticks. Work climbs a ladder from design to CI, every step has a worked example, and every rule comes with the scar that taught it."
+  },
+  {
+    "repo": "polecatspeaks/ops-herder",
+    "headline": "Keeping agents honest in an incident",
+    "story": "Ops Herder is the troubleshooting side: a starter kit of rules for using AI agents on live systems and incidents. An agent will grab the first idea that fits and hand it over with total confidence, so a fresh agent attacks the guess before anyone builds on it. Every number says how it was measured, ruled-out causes need proof too, and an investigating agent never changes a live system."
   }
 ]
