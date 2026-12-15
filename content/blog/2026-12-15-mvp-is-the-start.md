@@ -19,6 +19,10 @@ All that time since MVP? That's me going "Why? What purpose does this serve?" or
 
 Remember all those "oh, cool" features in the MVP? On the shelf now. The MVP is a mess, because it was done quickly to prove it could be done, and to have a reasonably similar shape to what I had in my mind. Now it's time to refine the shape.
 
+![Mockup of STAR's Race screen: lap, position, fuel, tire temperatures, class standings and a track map, filled with made-up demo data.](/blog/star-race-mockup.png)
+
+*A STAR mockup, just for funzies.*
+
 Think of a sculpture in clay. A big, huge, honking block of wet earth. It doesn't look like much to start, but give it some time and effort and it starts to take a somewhat recognizable shape. That's what MVP is.
 
 MVP is not the final shipped product. It's the proof that the product can be built. No more, no less.
