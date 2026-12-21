@@ -4,19 +4,20 @@ Status: Current
 
 The source of Christopher Mann's personal portfolio site, live at
 <https://star-stack.io>. It has home (`/`), experience (`/experience`), projects
-(`/projects`) and a blog (`/blog`, one page per post, RSS at `/blog/feed.xml`), plus a
-generated `robots.txt` and `sitemap.xml`.
+(`/projects`), a blog (`/blog`, one page per post, RSS at `/blog/feed.xml`) and an office
+hours application form (`/office-hours`), plus a generated `robots.txt` and `sitemap.xml`.
 
 ## Stack and hosting
 
-- Next.js (App Router), React and TypeScript. Every route is statically generated at
+- Next.js (App Router), React and TypeScript. Every page is statically generated at
   build time; there is no database and no per-request GitHub fetch (`/projects` sets
-  `dynamic = 'force-static'`).
+  `dynamic = 'force-static'`). The one server function is `POST /api/office-hours`,
+  which handles the office hours form; see [docs/office-hours.md](docs/office-hours.md).
 - Hosted on Vercel (project `portfolio`) through Vercel's Git integration. Every merge to
   `main` deploys to production; pushes to other branches get their own preview URL.
-- Vercel Web Analytics (`@vercel/analytics`, mounted in `app/layout.tsx`) is the only
-  visitor-data collector, as Law 5 allows. Nothing else may be added without amending
-  that law.
+- Vercel Web Analytics (`@vercel/analytics`, mounted in `app/layout.tsx`) and the office
+  hours application form are the only visitor-data collectors, as Law 5 allows. Nothing
+  else may be added without amending that law.
 - Security headers, including a Content-Security-Policy, are set in `next.config.js`.
 
 ## Where the content comes from

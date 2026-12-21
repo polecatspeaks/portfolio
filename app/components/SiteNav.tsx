@@ -38,6 +38,9 @@ export default function SiteNav() {
         <Link href="/blog" {...activeProps(pathname, '/blog', true)}>
           Blog
         </Link>
+        <Link href="/office-hours" {...activeProps(pathname, '/office-hours')}>
+          Office Hours
+        </Link>
       </div>
     </nav>
   );

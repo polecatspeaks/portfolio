@@ -24,6 +24,10 @@ describe('SiteNav', () => {
     expect(source).toMatch(/activeProps\(pathname, '\/blog', true\)/);
   });
 
+  it('links to /office-hours', () => {
+    expect(source).toContain('href="/office-hours"');
+  });
+
   it('reads the current route via usePathname for active-link highlighting', () => {
     expect(source).toContain('usePathname');
   });

@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: 'https://star-stack.io/experience' },
     { url: 'https://star-stack.io/projects' },
     { url: 'https://star-stack.io/blog' },
+    { url: 'https://star-stack.io/office-hours' },
     ...posts.map((post) => ({
       url: `https://star-stack.io/blog/${post.slug}`,
       lastModified: post.date,
